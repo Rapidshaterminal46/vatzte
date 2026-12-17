@@ -1,0 +1,22 @@
+@startuml
+!include theme.iuml
+title Option Desk - Repository and third-party terms
+
+component "Option Desk source\nengine, shell, agent, skills\nPolyForm Noncommercial 1.0.0" as work #C6E9C6
+component "Permitted noncommercial uses\nsubject to the full licence terms" as nc
+component "Commercial use\nseparate written agreement" as commercial
+component "Third-party components\nretain their own licences" as third
+component "Market data\nprovider terms and user rights" as data
+nc --> work
+commercial --> work
+third ..> work : see THIRD-PARTY.md
+data ..> work : separate data permissions
+note bottom of work
+LICENSE is the controlling text.
+LICENSES.md explains the repository policy.
+DISCLAIMER.md describes the research limitations.
+Historical versions retain their recorded licence terms.
+end note
+
+caption This diagram summarizes repository documents. It does not replace LICENSE, LICENSES.md or third-party terms.
+@enduml

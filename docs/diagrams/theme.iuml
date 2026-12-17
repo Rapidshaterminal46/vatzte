@@ -1,0 +1,4 @@
+' Shared sketchy-outline theme for Option Desk diagrams.
+' White background keeps PNG and SVG exports readable in documents.
+!$BGCOLOR = "#FFFFFF"
+!theme sketchy-outline

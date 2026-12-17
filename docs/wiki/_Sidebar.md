@@ -1,0 +1,26 @@
+**Option Desk**
+
+- [Guide home](Home.md)
+- [Getting started](Getting-Started.md)
+- [Installation](Installation.md)
+- [Install skills](Skill-Installation.md)
+- [Agent workflows](Agent-Workflows.md)
+- [Importing data](Importing-Data.md)
+- [Examples](Examples.md)
+- [Dashboard tour](Dashboard.md)
+- [Reading results](Reading-Results.md)
+- [Troubleshooting](Troubleshooting.md)
+- [Architecture and diagrams](Architecture.md)
+- [Master algorithm](Algorithm.md)
+- [Preserved project reference](Reference-README.md)
+- [Earlier FAQ](Reference-FAQ.md)
+- [Earlier installation guide](Reference-INSTALL.md)
+- [Development](Development.md)
+- [Documentation map](Documentation-Map.md)
+
+[Repository](https://github.com/Iman/agent-driven-options-desk-and-skills) · [Report a problem](https://github.com/Iman/agent-driven-options-desk-and-skills/issues)
+
+
+---
+
+📡 free trading signals — daily picks → [https://194-242-56-10.sslip.io/m/gh](https://194-242-56-10.sslip.io/m/gh)

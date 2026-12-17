@@ -1,0 +1,34 @@
+@startuml
+!include theme.iuml
+title Option Desk - Local and hosted skill sources
+
+component "shell/skills\n6 local SKILL.md files" as local #C6E9C6
+component "CLI argparse parsers" as parsers
+component "gen_runtime_docs.py" as gen
+component "AGENTS.md\nprogressive skill discovery" as agents
+component "GEMINI.md\ncompiled runtime instructions" as gemini
+component "Claude Code\nreads skill files" as claude
+component "openai-skills\n4 hosted SKILL.md files" as hosted
+component "scripts/package.py" as pack
+component "Local plugin bundle\ncommands + reviewers + skills" as lp
+component "Hosted plugin bundle\nremote MCP connection + skills" as hp
+component "Runtime and packaging tests\nsource/copy consistency" as tests
+local --> gen
+parsers --> gen
+gen --> agents
+gen --> gemini
+local --> claude
+local --> pack
+hosted --> pack
+pack --> lp
+pack --> hp
+gen --> tests
+pack --> tests
+note bottom of hosted
+Hosted and local skills are different editions.
+Some names overlap. Their tool and runtime assumptions differ.
+See the installation guide for each product and account route.
+end note
+
+caption Sources: shell/tools/gen_runtime_docs.py and scripts/package.py. Edit sources before regenerating copies.
+@enduml

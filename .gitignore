@@ -1,0 +1,39 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+*.env
+config.env
+.optiondesk/
+secrets/
+*.key
+*.pem
+credentials.json
+.gemini/
+artifacts/
+.tmp/
+
+# CodeGraph index: machine-local, rebuilt by scripts/refresh.py
+.codegraph/
+.coverage
+.coverage.*
+htmlcov/
+.DS_Store
+*.ansi
+
+# Keep personal material out of version control.
+campaign_notes.md
+*campaign-notes*
+*_cv.*
+*-cv.*
+cv.*
+resume.*
+
+# Private article drafts, math, LaTeX, diagrams, images, and build outputs.
+/article/
